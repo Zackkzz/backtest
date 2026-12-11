@@ -1,0 +1,22 @@
+[project]
+name = "backtest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "ZackMac", email = "zackzeng1@outlook.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "backtesting>=0.6.6",
+    "optopsy>=2.4.2",
+    "ta-lib>=0.8.4",
+    "yfinance>=1.8.0",
+]
+
+[project.scripts]
+backtest = "backtest:main"
+
+[build-system]
+requires = ["uv_build>=0.12.21,<0.13.0"]
+build-backend = "uv_build"
